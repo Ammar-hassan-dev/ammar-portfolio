@@ -24,7 +24,7 @@ const Footer = () => {
           <div className="flex gap-6 text-2xl">
 
             <a
-              href="https://github.com/ammar2195575"
+              href="https://github.com/Ammar-hassan-dev"
               target="_blank"
               rel="noreferrer"
               className="hover:text-cyan-400 transition"
