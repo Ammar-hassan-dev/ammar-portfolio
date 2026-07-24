@@ -47,9 +47,6 @@ function Hero() {
           transition={{ duration: 1 }}
           className="order-2 lg:order-1 text-center lg:text-left"
         >
-          <p className="text-cyan-400 font-semibold text-lg mb-3">
-            👋 Welcome To My Portfolio
-          </p>
 
           <h1 className="text-5xl lg:text-7xl font-extrabold leading-tight">
             Hi, I'm
