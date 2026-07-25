@@ -11,16 +11,13 @@ import {
 
 import {
   SiFlutter,
-  SiFastapi,
-  SiPostgresql,
 } from "react-icons/si";
 
 const skills = [
   { name: "Python", icon: <FaPython />, level: 90 },
   { name: "Flutter", icon: <SiFlutter />, level: 85 },
   { name: "React", icon: <FaReact />, level: 80 },
-  { name: "FastAPI", icon: <SiFastapi />, level: 75 },
-  { name: "PostgreSQL", icon: <SiPostgresql />, level: 75 },
+  
   { name: "Git", icon: <FaGitAlt />, level: 85 },
   { name: "GitHub", icon: <FaGithub />, level: 90 },
   { name: "HTML", icon: <FaHtml5 />, level: 90 },
